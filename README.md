@@ -1,6 +1,8 @@
 # The Funniest Thing Your Washing Machine Would Say
 
-![badge](https://img.shields.io/badge/make.fun-u--rainaaprilia--the--funniest--thing--your--washing--f35fe2c3-blue)
+[![make.fun](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
+[![rank](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/Kivye/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/rank.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
+[![reward](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/Kivye/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/reward.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
 
 > Repo publik: `https://github.com/Kivye/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3`
 
