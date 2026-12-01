@@ -2,8 +2,7 @@
 
 ![badge](https://img.shields.io/badge/make.fun-u--rainaaprilia--the--funniest--thing--your--washing--f35fe2c3-blue)
 
-> TODO-FIRE: ganti `TODO-FIRE` di bawah dengan owner/repo GitHub saat fire job membuat repo publik:
-> `https://github.com/TODO-FIRE-OWNER/TODO-FIRE-REPO`
+> Repo publik: `https://github.com/Kivye/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3`
 
 Satu baris first-person dari mesin cuci — entry untuk kompetisi make.fun
 `u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3` ($2, WTA, blind rounds).
